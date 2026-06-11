@@ -4,7 +4,7 @@ import TaskForm from './components/TaskForm'
 import TaskList from './components/TaskList'
 import FilterBar from './components/FilterBar'
 
-const API = 'http://localhost:5000'
+const API = 'https://sg-assessment-backend.onrender.com'
 
 export default function App() {
   const [tasks, setTasks] = useState([])
