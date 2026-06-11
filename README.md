@@ -92,7 +92,7 @@ App runs on `http://localhost:5173`
 ---
 
 ## Project Structure
-
+```
 sg-assessment/
 ├── client/                  # React frontend
 │   ├── src/
@@ -110,3 +110,4 @@ sg-assessment/
 │   └── package.json
 │
 └── README.md
+```
